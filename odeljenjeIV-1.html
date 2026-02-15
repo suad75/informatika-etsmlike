@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!-- HTML sajta – Gimnazija (Prirodno-matematički smer) Odeljenje IV-1 -->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnazija – Odeljenje IV-1</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+<script>
+function otvoriPDF(putanja) {
+
+  fetch(putanja, { method: 'HEAD' })
+    .then(response => {
+
+      if (response.ok) {
+        window.open(putanja, "_blank");
+      } else {
+        alert("📄 Materijal za datu nastavnu jedinicu  biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno ");
+      }
+
+    })
+    .catch(() => {
+      alert("📄 Materijal za datu nastavnu jedinicu biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno");
+    });
+}
+</script>
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+    <div class="school">Ekonomsko-turistička škola</div>
+
+    <div class="teacher-social">
+        <div class="teacher">
+            Profesor: <strong>Suad Destani</strong>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+    </div>
+</header>
+
+<!-- ================= LOGO + NASLOV ================= -->
+<div class="logo-title">
+    <img src="slike/logo.png" alt="Logo škole" class="stilizovana-slika">
+    <h1>Računarstvo i informatika</h1>
+</div>
+
+<!-- ================= GLAVNA NAVIGACIJA ================= -->
+<nav class="glavni-nav">
+    <a href="index.html">Početna</a>
+    <a href="gimnazija.html" class="active">Odeljenja Gimnazije</a>
+    <a href="ekonomija.html">Odeljenja Ekonomija</a>
+    <a href="pravo.html">Odeljenja Pravo</a>
+    <a href="materijal.html">Materijali za učenje</a>
+    <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<!-- ================= NASLOV + NAV ODELJENJA ================= -->
+<section class="odeljenja-header">
+    <h1>Gimnazija – prirodno-matematički smer</h1>
+
+    <nav class="odeljenja-nav">
+        <ul>
+            <li><a href="odeljenjeI-1.html" >Odeljenje I-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeII-1.html" >Odeljenje II-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIII-1.html" >Odeljenje III-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIV-1.html" class="active">Odeljenje IV-1<br>Računarstvo i informatika</a></li>
+        </ul>
+    </nav>
+</section>
+
+
+<!-- ================= GLAVNI SADRŽAJ – ODELJENJE IV-1 ================= -->
+<main>
+
+    <!-- Naslov odeljenja -->
+    <div class="main-header">
+		<h2>Prirodno-matematički smer</h2>
+		<p class="odeljenje">Odeljenje IV-1</p>
+		<h3>Računarstvo i informatika : Nastavne teme</h3>
+	</div>
+
+   <!-- ================= TEMA 1 ================= -->
+<section id="prva1">
+  <details>
+    <summary>Baze podataka<br> Nastavne jedinice :</summary>
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/plan-program-baze.pdf'); return false;">Upoznavanje učenika sa nastavnim planom i programom</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/osnovni-pojmovi.pdf'); return false;">Osnovni pojmovi i primeri baze podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/sistemi-za-upravljanje.pdf'); return false;">Sistemi za upravljanje bazama podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/tabelarna-organizacija.pdf'); return false;">Tabelarna organizacija podataka (primarni ključ, indeksi)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/povezane-tabele.pdf'); return false;">Povezane tabele (strani ključ)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/projektovanje-baze.pdf'); return false;">Projektovanje baze podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/nacini-interakcije.pdf'); return false;">Načini interakcije sa SUBP</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/instalacija-sqlite.pdf'); return false;">Instalacija sistema SQLite i SQLite Studio</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/kreiranje-baze.pdf'); return false;">Kreiranje baze podataka u programu SQLite Studio</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/kreiranje-tabela.pdf'); return false;">Kreiranje tabela u programu SQLite Studio</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/rad-sa-podacima.pdf'); return false;">Rad sa podacima u tabeli</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/podesavanja-ogr.pdf'); return false;">Podešavanja dodatnih ograničenja u tabelama</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/upiti.pdf'); return false;">Postavljanje upita</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/upiti-select.pdf'); return false;">Upiti SELECT</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/operatori-funkcije.pdf'); return false;">Operatori i funkcije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/sortiranje-agregat.pdf'); return false;">Sortiranje, agregatne funkcije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/izmena-podataka.pdf'); return false;">Izmena podataka u bazi</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/sistematizacija-baze.pdf'); return false;">Sistematizacija – baze podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/upiti-izvestaji.pdf'); return false;">Upiti i izveštaji</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/administracija-baze.pdf'); return false;">Administracija baze podataka, dodela uloga i dozvola</a></li>
+    </ol>
+  </details>
+</section>
+
+<!-- ================= TEMA 2 ================= -->
+<section id="druga1">
+  <details>
+    <summary>Računarske mreže i internet<br> Nastavne jedinice :</summary>
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/umrezavanje.pdf'); return false;">Pojam i prednosti umrežavanja. Struktura i organizacija mreže</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/mrezni-slojevi.pdf'); return false;">Mrežni slojevi i protokoli</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/internet-povezivanje.pdf'); return false;">Povezivanje na internet</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/kucne-kancelarijske.pdf'); return false;">Kućne i kancelarijske mreže</a></li>
+    </ol>
+  </details>
+</section>
+
+<!-- ================= TEMA 3 ================= -->
+<section id="treca1">
+  <details>
+    <summary>Serverske VEB tehnologije<br> Nastavne jedinice :</summary>
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/uloga-klijenta-servera.pdf'); return false;">Uloga klijenta i servera u web aplikacijama</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/osnovni-elementi-jezik.pdf'); return false;">Osnovni elementi odabranog jezika za kreiranje savremenih skripti</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/promenljive-izrazi.pdf'); return false;">Promenljive i izrazi</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/naredbe.pdf'); return false;">Naredbe</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/struktura-podataka.pdf'); return false;">Struktura podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/prenos-klijent-server.pdf'); return false;">Prenos podataka između klijenta i servera</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/obrada-server-skripti.pdf'); return false;">Obrada podataka korišćenjem serverskih skriptova</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/provera-znanja.pdf'); return false;">Provera znanja – test</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/dinamicke-stranice.pdf'); return false;">Dinamički generisane web stranice korišćenjem skriptova</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/programski-interface-baze.pdf'); return false;">Programski interfejs prema bazama podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/programiranje-pristup-bazi.pdf'); return false;">Programiranje pristupa bazi podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/upotreba-baza-web.pdf'); return false;">Upotreba baza podataka u web aplikacijama</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/veze-tabele.pdf'); return false;">Veze i tabele</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/umetanje-sadrzaja.pdf'); return false;">Umetanje sadržaja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/generisanje-formulara.pdf'); return false;">Generisanje formulara unutar web-stranica</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/generisanje-atributa.pdf'); return false;">Generisanje atributa i elemenata</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/provera-znanja2.pdf'); return false;">Provera znanja – test</a></li>
+    </ol>
+  </details>
+</section>
+
+<!-- ================= TEMA 4 ================= -->
+<section id="cetvrto1">
+  <details>
+    <summary>Oblasti primene savremenog računarstva<br> Nastavne jedinice :</summary>
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/internet_stvari.pdf'); return false;">Интернет ствари (Internet of Things)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/internet_zdravstvo.pdf'); return false;">Интернет ствари и здравство</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/pametni_gradovi.pdf'); return false;">Паметни градови</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/big_data.pdf'); return false;">Обрада великих количина података (Big Data)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/robotika.pdf'); return false;">Роботика</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/vestacka_inteligencija.pdf'); return false;">Вештачка интелигенција</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/masinsko_ucenje.pdf'); return false;">Машинско учење</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/nadgledano_ucenje.pdf'); return false;">Надгледано машинско учење</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/nenadgledano_ucenje.pdf'); return false;">Ненадгледано машинско учење</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ucevanje_potkrepljivanjem.pdf'); return false;">Учење поткрепљивањем</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/duboko_ucenje.pdf'); return false;">Дубоко учење</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/primena_ai_drustvo.pdf'); return false;">Примена вештачке интелигенције и друштво</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/sistematizacija_gradiva.pdf'); return false;">Систематизација градива</a></li>
+    </ol>
+  </details>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  || Predmet : Računarstvo i informatika
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- HTML sajta – Gimnazija (Prirodno-matematički smer) Odeljenje III-1 -->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnazija – Odeljenje III-1</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+<script>
+function otvoriPDF(putanja) {
+
+  fetch(putanja, { method: 'HEAD' })
+    .then(response => {
+
+      if (response.ok) {
+        window.open(putanja, "_blank");
+      } else {
+        alert("📄 Materijal za datu nastavnu jedinicu  biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno ");
+      }
+
+    })
+    .catch(() => {
+      alert("📄 Materijal za datu nastavnu jedinicu biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno");
+    });
+}
+</script>
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+    <div class="school">Ekonomsko-turistička škola</div>
+
+    <div class="teacher-social">
+        <div class="teacher">
+            Profesor: <strong>Suad Destani</strong>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+    </div>
+</header>
+
+<!-- ================= LOGO + NASLOV ================= -->
+<div class="logo-title">
+    <img src="slike/logo.png" alt="Logo škole" class="stilizovana-slika">
+    <h1>Računarstvo i informatika</h1>
+</div>
+
+<!-- ================= GLAVNA NAVIGACIJA ================= -->
+<nav class="glavni-nav">
+    <a href="index.html">Početna</a>
+    <a href="gimnazija.html" class="active">Odeljenja Gimnazije</a>
+    <a href="ekonomija.html">Odeljenja Ekonomija</a>
+    <a href="pravo.html">Odeljenja Pravo</a>
+    <a href="materijal.html">Materijali za učenje</a>
+    <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<!-- ================= NASLOV + NAV ODELJENJA ================= -->
+<section class="odeljenja-header">
+    <h1>Gimnazija – prirodno-matematički smer</h1>
+
+    <nav class="odeljenja-nav">
+        <ul>
+            <li><a href="odeljenjeI-1.html" >Odeljenje I-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeII-1.html" >Odeljenje II-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIII-1.html" class="active">Odeljenje III-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIV-1.html">Odeljenje IV-1<br>Računarstvo i informatika</a></li>
+        </ul>
+    </nav>
+</section>
+
+
+<!-- ================= GLAVNI SADRŽAJ – ODELJENJE III-1 ================= -->
+<main>
+
+    <!-- Naslov odeljenja -->
+    <div class="main-header">
+		<h2>Prirodno-matematički smer</h2>
+		<p class="odeljenje">Odeljenje III-1</p>
+		<h3>Računarstvo i informatika : Nastavne teme</h3>
+	</div>
+
+   <!-- ================= TEMA 1 ================= -->
+<section id="prva1">
+  <details>
+    <summary>Računarska grafika<br>Nastavne jedinice :</summary>
+    <ol>
+
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/plan-program-grafika.pdf'); return false;">Upoznavanje učenika s planom i programom</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/uvod-grafika.pdf'); return false;">Uvod u računarsku grafiku – raster i vektorska grafika</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/boje-memorija.pdf'); return false;">Zapisivanje boja u memoriji računara</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/formati.pdf'); return false;">Formati grafičkih datoteka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/programi-grafika.pdf'); return false;">Programi za obradu raster i vektorskih slika</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/rad-grafika.pdf'); return false;">Rad u programima za raster i vektorsku grafiku</a></li>
+
+    </ol>
+  </details>
+</section>
+
+<!-- ================= TEMA 2 ================= -->
+<section id="druga1">
+  <details>
+    <summary>VEB dizajn<br>Nastavne jedinice :</summary>
+    <ol>
+
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/uvod-web-dizajn.pdf'); return false;">Uvod u web-dizajn</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/wordpress-resenja.pdf'); return false;">Rad sa gotovim web-dizajn rešenjima – WordPress</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/primer-wordpress.pdf'); return false;">Primer kreiranja web-sajta u sistemu WordPress</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/pristupi-web.pdf'); return false;">Pristupi kreiranju i jezici za opis web-strana</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/osnovna-struktura-html.pdf'); return false;">Osnovna struktura HTML strane</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/celine-telo-html.pdf'); return false;">Celine u telu HTML dokumenta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/pasusi-liste.pdf'); return false;">Pasusi, liste, adrese i citati</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/opis-veze.pdf'); return false;">Opis teksta i veze</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/tabele.pdf'); return false;">Tabele</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/umetnuti-sadrzaj.pdf'); return false;">Umetnuti sadržaj</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/osnovi-html.pdf'); return false;">Osnovi strukture HTML</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/atributi-formulari.pdf'); return false;">Generički atributi i elementi – formulari</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/osnovi-html-sistematizacija.pdf'); return false;">Osnovi strukture HTML – sistematizacija gradiva</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/opsta-sintaksa-css.pdf'); return false;">Opšta sintaksa stilskih listova</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/ukljucivanje-css.pdf'); return false;">Uključivanje stilskih listova u HTML dokumente</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/najcesci-selektori.pdf'); return false;">Najčešće korišćeni selektori</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/najcesca-svojstva.pdf'); return false;">Najčešće korišćena svojstva i njihove vrednosti</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/stilizovanje-web.pdf'); return false;">Stilizovanje web-strane</a></li>
+
+    </ol>
+  </details>
+</section>
+
+<!-- ================= TEMA 3 ================= -->
+<section id="treca1">
+  <details>
+    <summary>Klijentsko VEB programiranje<br>Nastavne jedinice :</summary>
+    <ol>
+
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/uvod-javascript.pdf'); return false;">Uvod u JavaScript – kreiranje delova web-strane</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/klijentsko-web.pdf'); return false;">Klijentsko web-programiranje</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/provera-formular.pdf'); return false;">Provera jednostavnog formulara – strana čiji se izgled može menjati</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/galerija-slika.pdf'); return false;">Galerija slika</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/petlja-for.pdf'); return false;">Petlja for</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/filtriranje-sortiranje.pdf'); return false;">Filtriranje i sortiranje</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/ii1/interaktivni-elementi.pdf'); return false;">Kreiranje web-strane sa interaktivnim elementima</a></li>
+
+    </ol>
+  </details>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  || Predmet : Računarstvo i informatika
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+
+</body>
+</html>

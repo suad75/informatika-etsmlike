@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!-- HTML sajta – Gimnazija (Prirodno-matematički smer) Odeljenje II-1 -->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnazija – Odeljenje II-1</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+<script>
+function otvoriPDF(putanja) {
+
+  fetch(putanja, { method: 'HEAD' })
+    .then(response => {
+
+      if (response.ok) {
+        window.open(putanja, "_blank");
+      } else {
+        alert("📄 Materijal za datu nastavnu jedinicu  biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno ");
+      }
+
+    })
+    .catch(() => {
+      alert("📄 Materijal za datu nastavnu jedinicu biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno");
+    });
+}
+</script>
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+    <div class="school">Ekonomsko-turistička škola</div>
+
+    <div class="teacher-social">
+        <div class="teacher">
+            Profesor: <strong>Suad Destani</strong>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+    </div>
+</header>
+
+<!-- ================= LOGO + NASLOV ================= -->
+<div class="logo-title">
+    <img src="slike/logo.png" alt="Logo škole" class="stilizovana-slika">
+    <h1>Računarstvo i informatika</h1>
+</div>
+
+<!-- ================= GLAVNA NAVIGACIJA ================= -->
+<nav class="glavni-nav">
+    <a href="index.html">Početna</a>
+    <a href="gimnazija.html" class="active">Odeljenja Gimnazije</a>
+    <a href="ekonomija.html">Odeljenja Ekonomija</a>
+    <a href="pravo.html">Odeljenja Pravo</a>
+    <a href="materijal.html">Materijali za učenje</a>
+    <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<!-- ================= NASLOV + NAV ODELJENJA ================= -->
+<section class="odeljenja-header">
+    <h1>Gimnazija – prirodno-matematički smer</h1>
+
+    <nav class="odeljenja-nav">
+        <ul>
+            <li><a href="odeljenjeI-1.html" >Odeljenje I-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeII-1.html" class="active">Odeljenje II-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIII-1.html">Odeljenje III-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIV-1.html">Odeljenje IV-1<br>Računarstvo i informatika</a></li>
+        </ul>
+    </nav>
+</section>
+
+<!-- ================= GLAVNI SADRŽAJ ================= -->
+<!-- ================= GLAVNI SADRŽAJ – ODELJENJE II-1 ================= -->
+<main>
+
+    <!-- Naslov odeljenja -->
+    <div class="main-header">
+		<h2>Prirodno-matematički smer</h2>
+		<p class="odeljenje">Odeljenje II-1</p>
+		<h3>Računarstvo i informatika : Nastavne teme</h3>
+	</div>
+
+    <!-- ================= TEMA 1 ================= -->
+<section id="prva1">
+    <details>
+        <summary>Programi za tabelarno izračunavanje</br> Nastavne jedinice :</summary>
+        <ol>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/plan-program.pdf')">Upoznavanje učenika sa nastavnim planom i programom</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/program-tabele.pdf')">Program za tabelarna izračunavanja</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/unos-podataka.pdf')">Unos različitih tipova podataka u tabelu</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/transformacija.pdf')">Transformacija tabele (dodavanje i brisanje redova i kolona)</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/formatiranje.pdf')">Formatiranje tabele</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/matematicke-funkcije.pdf')">Matematičke i statističke funkcije u Excel-u</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/logicke-funkcije.pdf')">Logičke funkcije u Excel-u</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/utvrdjivanje.pdf')">Utvrdjivanje gradiva</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/adresiranje.pdf')">Apsolutno i relativno adresiranje – formule</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/sortiranje.pdf')">Sortiranje podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/filtriranje.pdf')">Filtriranje podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/grafici.pdf')">Grafičko predstavljanje podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/pivot-tabele.pdf')">Kreiranje izvedenih (pivot) tabela</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/stampa.pdf')">Priprema za štampu i štampanje tabela</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/vezba.pdf')">Vežba – tabelarno izračunavanje</a></li>
+        </ol>
+    </details>
+</section>
+
+<!-- ================= TEMA 2 ================= -->
+<section id="druga1">
+    <details>
+        <summary>Rad sa podacima u tekstualnom programskom jeziku</br> Nastavne jedinice :</summary>
+        <ol>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/programski-jezici.pdf')">Programski jezici i okruženja pogodna za analizu i obradu podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/unos-niz.pdf')">Unos podataka u jednodimenzionalne nizove</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/analiza-niz.pdf')">Jednostavna analiza nizova podataka bibliotekama (sabiranje, min, max, prosek...)</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/graficki-niz.pdf')">Grafičko predstavljanje nizova podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/tabelarni-podaci.pdf')">Unos i predstavljanje tabelarno zapisanih podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/prosek-niza.pdf')">Prosek niza brojeva</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/sortiranje-medijana.pdf')">Sortiranje niza i njegova medijana</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/prikaz-niza.pdf')">Prikazivanje niza podataka i njegovog proseka ili medijane</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/sortiranje-filtriranje.pdf')">Sortiranje i filtriranje podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/frekvencijska-analiza.pdf')">Frekvencijska analiza podataka</a></li>
+        </ol>
+    </details>
+</section>
+
+<!-- ================= TEMA 3 ================= -->
+<section id="treca1">
+    <details>
+        <summary>Programiranje</br> Nastavne jedinice :</summary>
+        <ol>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/tabelarni-vezba.pdf')">Tabelarno predstavljeni podaci – vežba</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/osnovni-algoritmi.pdf')">Osnovni algoritmi za obradu i analizu podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/ucitavanje-serije.pdf')">Učitavanje, generisanje i ispis serije podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/generisanje-serije.pdf')">Generisanje pravilnih serija podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/osnovi-algoritama.pdf')">Osnovi algoritama nad jednodimenzionalnom serijom podataka</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/sabiranje-mnozenje.pdf')">Sabiranje i množenje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/stepenovanje-brojanje.pdf')">Stepenovanje i brojanje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/minimum-maksimum.pdf')">Minimum i maksimum</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/preslikavanje.pdf')">Preslikavanje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/filtriranje.pdf')">Filtriranje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/grupisanje.pdf')">Grupisanje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/linearna-pretraga.pdf')">Linearne pretrage</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/test.pdf')">Test – provera znanja</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/sortiranje.pdf')">Sortiranje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/binarna-pretraga.pdf')">Binarna pretraga</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/ugnezdjene-petlje.pdf')">Ugneždene petlje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/tabele-podaci.pdf')">Tabele sa podacima</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/matrice.pdf')">Matrice</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/vezba-programiranje.pdf')">Vežba – programiranje</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/datoteke.pdf')">Rad sa datotekama i direktorijumima</a></li>
+            <li><a href="#" onclick="otvoriPDF('pdf/ii1/sistematizacija.pdf')">Sistematizacija gradiva</a></li>
+        </ol>
+    </details>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  || Predmet : Računarstvo i informatika
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+
+</body>
+</html>

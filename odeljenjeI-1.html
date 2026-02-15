@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<!-- HTML sajta – Gimnazija (Prirodno-matematički smer) Odeljenje I-1 -->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnazija – Odeljenje I-1</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+<script>
+function otvoriPDF(putanja) {
+
+  fetch(putanja, { method: 'HEAD' })
+    .then(response => {
+
+      if (response.ok) {
+        window.open(putanja, "_blank");
+      } else {
+        alert("📄 Materijal za datu nastavnu jedinicu  biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno ");
+      }
+
+    })
+    .catch(() => {
+      alert("📄 Materijal za datu nastavnu jedinicu biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno");
+    });
+}
+</script>
+
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+    <div class="school">Ekonomsko-turistička škola</div>
+
+    <div class="teacher-social">
+        <div class="teacher">
+            Profesor: <strong>Suad Destani</strong>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+    </div>
+</header>
+
+<!-- ================= LOGO + NASLOV ================= -->
+<div class="logo-title">
+    <img src="slike/logo.png" alt="Logo škole" class="stilizovana-slika">
+    <h1>Računarstvo i informatika</h1>
+</div>
+
+<!-- ================= GLAVNA NAVIGACIJA ================= -->
+<nav class="glavni-nav">
+    <a href="index.html">Početna</a>
+    <a href="gimnazija.html" class="active">Odeljenja Gimnazije</a>
+    <a href="ekonomija.html">Odeljenja Ekonomija</a>
+    <a href="pravo.html">Odeljenja Pravo</a>
+    <a href="materijal.html">Materijali za učenje</a>
+    <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<!-- ================= NASLOV + NAV ODELJENJA ================= -->
+<section class="odeljenja-header">
+    <h1>Gimnazija – prirodno-matematički smer</h1>
+
+    <nav class="odeljenja-nav">
+        <ul>
+            <li><a href="odeljenjeI-1.html" class="active">Odeljenje I-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeII-1.html">Odeljenje II-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIII-1.html">Odeljenje III-1<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeIV-1.html">Odeljenje IV-1<br>Računarstvo i informatika</a></li>
+        </ul>
+    </nav>
+</section>
+
+<!-- ================= GLAVNI SADRŽAJ ================= -->
+<main>
+
+    <!-- Naslov odeljenja -->
+    <div class="main-header">
+		<h2>Prirodno-matematički smer</h2>
+		<p class="odeljenje">Odeljenje I-1</p>
+		<h3>Računarstvo i informatika : Nastavne teme</h3>
+	</div>
+
+    <!-- ================= IKT ================= -->
+    <section id="prva1">
+        <details >
+            <summary>IKT u savremenom društvu</br> Nastavne jedinice :</summary>
+            <ol>
+			<!-- ================= PDF ================= -->
+			<h4>Nastavne jedinice</h4>
+                <li><a href="pdf/ikt/ikt-01-pojam.pdf" target="_blank">Pojam i značaj IKT-a</a></li>
+				
+				<!-- ================= slajd Prezentacija ================= -->
+				
+				<li><a href="Materijali/ppt/I-1/Osnove html.pptx">📊 Osnove html</a></li>
+				
+				<!-- ================= PDF ================= -->
+				<li><a href="#" onclick="otvoriPDF('Materijali/pdf/I-1/osnove-html.pdf')">📄 Osnove HTML (PDF)</a></li>
+				
+				<!-- ================= PDF ================= -->
+				<li><a href="#" onclick="otvoriPDF('materijali/i1/pdf/ikt-uvod.pdf')">Razvoj IKT</a></li>				
+                 <li><a href="#" onclick="otvoriPDF('materijali/i1/pdf/ikt-uvod.pdf')">Razvoj IKT</a></li>
+				<li><a href="#" onclick="otvoriPDF('materijali/i1/pdf/ikt-02-razvoj.pdf')">Društveni aspekti IKT</a></li>
+		‚		<li><a href="#" onclick="otvoriPDF('materijali/i1/pdf/ikt-03-drustvo.pdf')">Globalne mreže — Internet</a></li>
+				<li><a href="#" onclick="otvoriPDF('materijali/i1/pdf/ikt-04-primena.pdf')">Značaj i primena računarske tehnologije</a></li>
+				<li><a href="#" onclick="otvoriPDF('materijali/i1/pdf/ikt-05-bezbednost.pdf')">Sistematizacija gradiva IKT</a></li>
+            </ol>
+        </details>
+    </section>
+
+    <!-- ================= RAČUNARSTVO ================= -->
+    <section id="druga1">
+        <details>
+            <summary>Računarstvo</br> Nastavne jedinice :</summary>
+            <ol>
+               <h4>Nastavne jedinice</h4>
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/info-tipovi.pdf')">
+				Predstavljanje raznih tipova informacija</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/merenje-informacija.pdf')">
+				Jedinice za merenje količine informacija. Kodiranje karaktera, kodne šeme</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/binarni-sistem.pdf')">
+				Kodiranje informacija korišćenjem binarnog brojnog sistema</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/struktura-racunara.pdf')">
+				Struktura i princip rada računara</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/procesor-memorija.pdf')">
+				Procesor, memorijska hijerarhija</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/magistrala-periferija.pdf')">
+				Magistrala i periferni uređaji</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/maticna-ram-memorije.pdf')">
+				Matična ploča, RAM memorija, spoljašnje memorije</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/softver.pdf')">
+				Sistemski softver. Operativni sistem. Aplikativni softver</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/uredjaji.pdf')">
+				Tastatura, miševi, štampači, skeneri</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/sistematizacija.pdf')">
+				Sistematizacija gradiva Računarstvo</a></li>
+            </ol>
+        </details>
+    </section>
+
+    <!-- ================= ORGANIZACIJA PODATAKA ================= -->
+    <section id="treca1">
+        <details>
+            <summary>Organizacija podataka i radno okruženje</br> Nastavne jedinice :</summary>
+            <ol><h4>Nastavne jedinice</h4>
+                <li><a href="#" onclick="otvoriPDF('pdf/ikt/gui-elementi-interakcija.pdf')">
+				Elementi grafičkog korisničkog interfejsa i interakcija sa njima (radna površina, prozori, meniji, dugmad, akcije sa mišem ili na ekranu osetljivom na dodir, prečice na tastaturi)
+				</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/operativni-sistem-podesavanja.pdf')">
+				Podešavanje operativnog sistema (dugmad, datum i vreme, radne površine, jezik i tastature, korisnički nalog)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/instalacija-uklanjanje-programa.pdf')">
+				Instaliranje i uklanjanje programa (aplikativnih programa, drajvera)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/rad-sa-dokumentima.pdf')">
+				Rad sa dokumentima i sistemom datoteka</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/zastita-racunara.pdf')">
+				Sredstva i metode zaštite računara i informacija</a></li>
+            </ol>
+        </details>
+    </section>
+
+    <!-- ================= DIGITALNI DOKUMENTI ================= -->
+    <section id="cetvrta1">
+        <details>
+            <summary>Kreiranje i uređivanje digitalnih dokumenata</br> Nastavne jedinice :</summary>
+            <ol>
+			<h4>Nastavne jedinice</h4>
+                <li><a href="#" onclick="otvoriPDF('pdf/ikt/unosteksta-uredjivanje.pdf')">
+				Unos teksta i njegovo jednostavno uređivanje(efikasno kretanje kroz tekst, kopiranje, premještanje, pretraga, zamena teksta)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/formatirovanje-oblika.pdf')">
+				Formatiranje i oblikovanje teksta (strelice, pasusi, karakteri)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/posebni-elementi.pdf')">
+				Posebni elementi u tekstu (liste, tabele, slike, matematičke formule itd.)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/obelezavanje-teksta.pdf')">
+				Obeležavanje teksta (Markdown notacija i elementi LaTex formula)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/stilovi-i-sadrzaj.pdf')">
+				Korišćenje i izrada stilova, generisanje sadržaja</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/prezentacija-pravila.pdf')">
+				Prezentacija i njihova primena / Pravila dobre prezentacije</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/kreiranje-slajdova-tekst.pdf')">
+				Kreiranje slajdova (umetanje i formatiranje teksta)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/kreiranje-slajdova-grafika.pdf')">
+				Kreiranje slajdova (umetanje grafikona i slika)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/kreiranje-slajdova-multimedija.pdf')">
+				Kreiranje slajdova (umetanje zvučnih i video zapisa)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/pozadina-dizajn.pdf')">
+				Izbor pozadine ili dizajn tema</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/efekti-animacija.pdf')">
+				Efekti animacije i interaktivna prezentacija (hiperlinkovi i dugmad)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/podesavanje-prezentacije.pdf')">
+				Podešavanje prezentacije za njeno prikazivanje / Štampanje dokumenta</a></li>
+            </ol>
+        </details>
+    </section>
+
+    <!-- ================= PROGRAMIRANJE ================= -->
+    <section id="peta1">
+        <details>
+            <summary>Programiranje</br>Nastavne jedinice :</summary>
+            <ol>
+               <li><a href="#" onclick="otvoriPDF('pdf/ikt/pojam-algoritma.pdf')">Pojam algoritma, struktura algoritma i načini opisivanja algoritma</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/diagram-toka.pdf')">Dijagram toka, blok dijagram</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/programski-jezici-okruzenja.pdf')">Programski jezici i programska okruženja</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/aritemeticka-izracunavanja.pdf')">
+					Aritmetička izračunavanja (izrazi, konstante, promenljive, operacije, osnovne ugrađene funkcije)</a></li>
+					
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/programiranje-niza-naredbi.pdf')">Programiranje niza naredbi - grananje</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/petlje.pdf')">Petlje</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/petlje-vezba.pdf')">Petlje - vežba</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/definisanje-procedure.pdf')">Definisanje procedure</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/procedure-sa-parametrima.pdf')">Procedure sa parametrima</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/kornjaca-grafika.pdf')">Kornjača grafika</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/procedure-vezba.pdf')">Procedure - vežba</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/grananje.pdf')">Grananje</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/struktura-podataka.pdf')">Struktura podataka</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/ugnezdjene-petlje.pdf')">Ugneždene petlje</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/petlje-i-strukture.pdf')">Petlje i strukture</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/funkcije.pdf')">Funkcije</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/sistematizacija-gradiva-programiranje.pdf')">
+				Sistematizacija gradiva – Programiranje niza naredbi</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/2d-grafika-pygame.pdf')">Dvodimenzionalna grafika pomoću biblioteke PyGame</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/crtanje-osnovnih-oblika.pdf')">Crtanje osnovnih oblika (duži, kvadrata, krug)</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/animacija-interaktivna-grafika.pdf')">Animacija i interaktivna 2D grafika</a></li>
+
+				<li><a href="#" onclick="otvoriPDF('pdf/ikt/sistematizacija-gradiva-vezba.pdf')">Sistematizacija gradiva – Vežba</a></li>
+            </ol>
+        </details>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  || Predmet : Računarstvo i informatika
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- HTML sajta – Odeljenja Pravo Odeljenje I-3 -->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trgovac – Odeljenje I-3</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+<script>
+function otvoriPDF(putanja) {
+
+  fetch(putanja, { method: 'HEAD' })
+    .then(response => {
+
+      if (response.ok) {
+        window.open(putanja, "_blank");
+      } else {
+        alert("📄 Materijal za datu nastavnu jedinicu  biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno ");
+      }
+
+    })
+    .catch(() => {
+      alert("📄 Materijal za datu nastavnu jedinicu biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno");
+    });
+}
+</script>
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+    <div class="school">Ekonomsko-turistička škola</div>
+
+    <div class="teacher-social">
+        <div class="teacher">
+            Profesor: <strong>Suad Destani</strong>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+    </div>
+</header>
+
+<!-- ================= LOGO + NASLOV ================= -->
+<div class="logo-title">
+    <img src="slike/logo.png" alt="Logo škole" class="stilizovana-slika">
+    <h1>Računarstvo i informatika</h1>
+</div>
+
+<!-- ================= GLAVNA NAVIGACIJA ================= -->
+<nav class="glavni-nav">
+    <a href="index.html">Početna</a>
+    <a href="gimnazija.html" >Odeljenja Gimnazije</a>
+    <a href="ekonomija.html" >Odeljenja Ekonomija</a>
+    <a href="pravo.html" class="active">Pravo / Trgovina</a>
+    <a href="materijal.html">Materijali za učenje</a>
+    <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<!-- ================= NASLOV + NAV ODELJENJA ================= -->
+<section class="odeljenja-header">
+    <h1>Trgovac</h1>
+
+    <nav class="odeljenja-nav">
+        <ul>
+            <li><a href="odeljenjeI-3.html" class="active">Odeljenje I-3<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeII-3.html">Odeljenje II-3<br>Poslovna informatika</a></li>
+            <li><a href="odeljenjeIII-3.html">Odeljenje III-3<br>Matematika</a></li>
+            <li><a href="odeljenjeIV-3.html">Odeljenje IV-3<br>Matematika</a></li>
+        </ul>
+    </nav>
+</section>
+
+<!-- ================= GLAVNI SADRŽAJ ================= -->
+<main>
+
+    <!-- Naslov odeljenja -->
+    <div class="main-header">
+		<h2>Trgovac</h2>
+		<p class="odeljenje">Odeljenje I-3</p>
+		<h3>Računarstvo i informatika : Nastavne teme</h3>
+	</div>
+
+
+<section id="prva1">
+  <details>
+    <summary>Osnovne računske operacije<br>Nastavne jedinice :</summary>
+
+    <h3>Nastavne jedinice</h3>
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/Karakteristike_kancelarija.pdf'); return false;">Karakteristike poslovanja i komunikacije u kancelariji</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Karakteristike_kancelarija2.pdf'); return false;">Karakteristike poslovanja i komunikacije u kancelariji</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Karakteristike_rad_na_daljinu.pdf'); return false;">Karakteristike poslovanja i komunikacije u radu na daljinu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Karakteristike_rad_na_daljinu2.pdf'); return false;">Karakteristike poslovanja i komunikacije u radu na daljinu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Karakteristike_startup.pdf'); return false;">Karakteristike startup poslovanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Karakteristike_startup2.pdf'); return false;">Karakteristike startup poslovanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Programi_web_alati_komunikacija.pdf'); return false;">Programi/web-alati za upravljanje poslovnom komunikacijom</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Programi_web_alati_komunikacija2.pdf'); return false;">Programi/web-alati za upravljanje poslovnom komunikacijom</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Projektni_zadatak_web_alati.pdf'); return false;">Projekat zadatak sa upotrebom web-alata</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Projektni_zadatak_web_alati2.pdf'); return false;">Projekat zadatak sa upotrebom web-alata</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Projektni_zadatak_web_alati3.pdf'); return false;">Projekat zadatak sa upotrebom web-alata</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistematizacija_gradiva.pdf'); return false;">Sistematizacija gradiva</a></li>
+    </ol>
+  </details>
+</section>
+
+    <section id="druga1">
+  <details>
+    <summary>Osnove rada u računarskom sistemu<br>Nastavne jedinice :</summary>
+
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/Podesavanje_radnog_okruzenja.pdf'); return false;">Podešavanje radnog okruženja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Podesavanje_radnog_okruzenja2.pdf'); return false;">Podešavanje radnog okruženja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Koncepti_organizacije.pdf'); return false;">Koncepti organizacije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Tipovi_datoteka.pdf'); return false;">Tipovi datoteka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Tipovi_datoteka2.pdf'); return false;">Tipovi datoteka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Pretraga_sadrzaja.pdf'); return false;">Pretraga sadržaja po različitim kriterijumima</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistematizacija_test_znanja.pdf'); return false;">Sistematizacija test znanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Manipulacija.pdf'); return false;">Manipulacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Instalacija.pdf'); return false;">Instalacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Instalacija2.pdf'); return false;">Instalacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Interfejs_tekst_procesora.pdf'); return false;">Interfejs tekst procesora</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Pravila_slepog_kucanja.pdf'); return false;">Pravila slepog kucanja</a></li>
+    </ol>
+  </details>
+</section>
+
+    <section id="treca1">
+  <details>
+    <summary>Primena IKT-a<br>Nastavne jedinice :</summary>
+
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/Operacije_sa_dokumentima.pdf'); return false;">Operacije sa dokumentima</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Editovanje_teksta.pdf'); return false;">Editovanje teksta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Umetanje_u_tekst.pdf'); return false;">Umetanje u tekst</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Pronalaženje_zadatog_teksta.pdf'); return false;">Pronalaženje teksta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Pronalaženje_zadatog_teksta2.pdf'); return false;">Pronalaženje teksta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Umetanje_ne_tekstualnih_objekata.pdf'); return false;">Umetanje netekstualnih objekata</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Umetanje_tabela.pdf'); return false;">Umetanje tabela</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Logicka_struktura_teksta.pdf'); return false;">Logička struktura teksta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Formatiraanje_teksta.pdf'); return false;">Formatiranje teksta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Formatiraanje_teksta2.pdf'); return false;">Formatiranje teksta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Ipravljenje_gresaka.pdf'); return false;">Ispravljanje grešaka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Numeracija_stranica.pdf'); return false;">Numeracija stranica</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Stilovi_i_sabloni.pdf'); return false;">Stilovi i šabloni</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Matematicke_formule.pdf'); return false;">Matematičke formule</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Individualni_saradnicki_rad.pdf'); return false;">Saradnički rad u oblaku</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Individualni_saradnicki_rad2.pdf'); return false;">Saradnički rad u oblaku</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Priprema_prezentacije.pdf'); return false;">Priprema prezentacije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Pravila_prezentacije.pdf'); return false;">Pravila prezentacije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Formatiraanje_teksta_prezentacija.pdf'); return false;">Formatiranje teksta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Dodavanje_objekata.pdf'); return false;">Dodavanje objekata</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Izbor_pozadine.pdf'); return false;">Izbor pozadine</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Animacija_prelazi.pdf'); return false;">Animacije i prelazi</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Interaktivne_prezentacije.pdf'); return false;">Interaktivne prezentacije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Priprema_prezentacije_javno.pdf'); return false;">Javno prikazivanje</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Saradnicki_rad_prezentacija.pdf'); return false;">Saradnički rad</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Nastup_prezenter.pdf'); return false;">Nastup prezentera</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Rad_sa_tabelama_okruzenje.pdf'); return false;">Rad u tabelarnom programu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Rad_sa_dokumentima.pdf'); return false;">Rad sa dokumentima</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Unosenje_podataka.pdf'); return false;">Unošenje podataka</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Izmena_celija.pdf'); return false;">Izmena ćelija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sortiranje_filtriranje.pdf'); return false;">Sortiranje i filtriranje</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Dodavanje_radnih_listova.pdf'); return false;">Radni listovi</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Funkcije_sabiranje.pdf'); return false;">Funkcije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Logic_functions.pdf'); return false;">Logičke funkcije</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Tipovi_grafikona.pdf'); return false;">Tipovi grafikona</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Tipovi_grafikona2.pdf'); return false;">Tipovi grafikona</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Stampanje.pdf'); return false;">Štampanje</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Vezba_tabelarni_programi.pdf'); return false;">Vežba — tabelarni programi</a></li>
+    </ol>
+  </details>
+</section>
+
+   <section id="cetvrta1">
+  <details>
+    <summary>Internet i elektronska komunikacija<br>Nastavne jedinice :</summary>
+
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/Server_www.pdf'); return false;">Serverski internet — WWW</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Elektronska_posta.pdf'); return false;">Elektronska pošta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Web_citaci_pretrazivaci.pdf'); return false;">Web-čitači i pretraživači</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Internet_mape_virtualni_telefoni.pdf'); return false;">Internet mape i virtuelni telefoni</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Socijalni_programi.pdf'); return false;">Društvene mreže</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Elektronska_trgovina.pdf'); return false;">Elektronska trgovina i bankarstvo</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Pravo_etika_internet.pdf'); return false;">Pravo i etika na internetu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Rac_mreze_lokalne.pdf'); return false;">Lokalne mreže</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Globalne_mreze.pdf'); return false;">Globalne mreže</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Internet_protokoli.pdf'); return false;">Internet protokoli</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Router_rutiranje.pdf'); return false;">Ruter i rutiranje</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistemi_domenskih_imena.pdf'); return false;">DNS sistem</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Formiranje_lokalne_mreze.pdf'); return false;">Formiranje lokalne mreže</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Povezivanje_lokalne_sa_globalnom.pdf'); return false;">Povezivanje sa internetom</a></li>
+    </ol>
+  </details>
+</section>
+
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  || Predmet : Računarstvo i informatika
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<!-- HTML sajta Kontakt-->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak </title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+	<header class="top-header">
+		<div class="school">Ekonomsko-turistička škola</div>
+		<div class="teacher-social">
+        <div class="teacher">Profesor: <strong>Suad Destani</strong></div>
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+		</div>
+	</header>
+    <!-- Logo i naslov predmeta -->
+		<div class="logo-title">
+			<img src="slike/logo.png" class="stilizovana-slika">
+			<h1>Računarstvo i informatika</h1>
+		</div> 
+    <!-- Navigacija sajta -->
+		<nav class="glavni-nav" id="meni">
+        <a href="index.html" >Početna</a>
+        <a href="gimnazija.html">Odeljenja Gimnazije</a>
+		<a href="ekonomija.html">Odeljenja Ekonomija</a>
+		<a href="pravo.html">Odeljenja Pravo</a>
+        <a href="materijal.html">Materijali za učenje</a>
+        <a href="kontakt.html" class="active">Kontakt</a>
+		</nav>
+    <header class="odeljenja-header">
+			<h1>Kontak osoba i vodić kroz  predmet</h1>
+		
+	</header>
+    <!-- Sekcije za odeljenja -->
+    <main class="odeljenja-grid">
+	<section id="prvo">
+    <h2>Računarstvo i informatika</h2>
+
+    <p>📍 Adresa: Selo Mlike – Dragaš</p>
+    <p>📞 Telefon: +383 44 000 000</p>
+    <p>📧 Email:
+        <a href="mailto:destanisuad@gmail.com">
+            destanisuad@gmail.com
+        </a>
+    </p>
+
+    <h3>Pošaljite poruku</h3>
+    <form onsubmit="sacuvajPoruku(event, 'prvo')">
+        <input type="text" placeholder="Ime i prezime" required>
+        <textarea placeholder="Vaša poruka" required></textarea>
+        <button type="submit">Pošalji</button>
+    </form>
+
+    <div class="poruke" id="poruke-prvo"></div>
+</section>
+<section id="drugo">
+    <h2>Poslovna informatika</h2>
+    <p>📍 Adresa: Selo Mlike – Dragaš</p>
+    <p>📞 Telefon: +383 44 000 000</p>
+    <p>📧 Email:
+        <a href="mailto:destanisuad@gmail.com">
+            destanisuad@gmail.com
+        </a>
+    </p>
+
+    <h3>Pošaljite poruku</h3>
+    <form onsubmit="sacuvajPoruku(event, 'prvo')">
+        <input type="text" placeholder="Ime i prezime" required>
+        <textarea placeholder="Vaša poruka" required></textarea>
+        <button type="submit">Pošalji</button>
+    </form>
+
+    <div class="poruke" id="poruke-prvo"></div>
+</section>
+<section id="trece">
+    <h2>Elektronsko poslovanje</h2>
+    <p>📍 Adresa: Selo Mlike – Dragaš</p>
+    <p>📞 Telefon: +383 44 000 000</p>
+    <p>📧 Email:
+        <a href="mailto:destanisuad@gmail.com">
+            destanisuad@gmail.com
+        </a>
+    </p>
+
+    <h3>Pošaljite poruku</h3>
+    <form onsubmit="sacuvajPoruku(event, 'prvo')">
+        <input type="text" placeholder="Ime i prezime" required>
+        <textarea placeholder="Vaša poruka" required></textarea>
+        <button type="submit">Pošalji</button>
+    </form>
+
+    <div class="poruke" id="poruke-prvo"></div>
+</section>
+<section id="cetvrto">
+    <h2>Matematika</h2>
+    <p>📍 Adresa: Selo Mlike – Dragaš</p>
+    <p>📞 Telefon: +383 44 000 000</p>
+    <p>📧 Email:
+        <a href="mailto:destanisuad@gmail.com">
+            destanisuad@gmail.com
+        </a>
+    </p>
+
+    <h3>Pošaljite poruku</h3>
+    <form onsubmit="sacuvajPoruku(event, 'prvo')">
+        <input type="text" placeholder="Ime i prezime" required>
+        <textarea placeholder="Vaša poruka" required></textarea>
+        <button type="submit">Pošalji</button>
+    </form>
+
+    <div class="poruke" id="poruke-prvo"></div>
+</section>
+<script>
+function sacuvajPoruku(event, predmetId) {
+    event.preventDefault();
+
+    const ime = event.target[0].value;
+    const poruka = event.target[1].value;
+
+    let poruke = JSON.parse(localStorage.getItem(predmetId)) || [];
+    poruke.push({ ime, poruka });
+
+    localStorage.setItem(predmetId, JSON.stringify(poruke));
+
+    event.target.reset();
+    prikaziPoruke(predmetId);
+}
+
+function prikaziPoruke(predmetId) {
+    const div = document.getElementById("poruke-" + predmetId);
+    const poruke = JSON.parse(localStorage.getItem(predmetId)) || [];
+
+    div.innerHTML = "<h4>Primljene poruke:</h4>";
+
+    poruke.forEach(p => {
+        div.innerHTML += `<p><strong>${p.ime}:</strong> ${p.poruka}</p>`;
+    });
+}
+
+window.onload = function () {
+    prikaziPoruke("prvo");
+    prikaziPoruke("drugo");
+    prikaziPoruke("trece");
+    prikaziPoruke("cetvrto");
+};
+</script>
+       
+    </main>
+
+    <!-- Footer sajta -->
+   <footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+</body>
+</html>

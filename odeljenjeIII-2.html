@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<!-- HTML sajta –Ekonomski tehničar Odeljenje III-2 -->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekonomski tehničar III-2</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+<script>
+function otvoriPDF(putanja) {
+
+  fetch(putanja, { method: 'HEAD' })
+    .then(response => {
+
+      if (response.ok) {
+        window.open(putanja, "_blank");
+      } else {
+        alert("📄 Materijal za datu nastavnu jedinicu  biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno ");
+      }
+
+    })
+    .catch(() => {
+      alert("📄 Materijal za datu nastavnu jedinicu biće dostupan nakon obrade nastavne jedinice u školi kada je nastavnim planom i programom  predvidjeno");
+    });
+}
+</script>
+<!-- ================= HEADER ================= -->
+<header class="top-header">
+    <div class="school">Ekonomsko-turistička škola</div>
+
+    <div class="teacher-social">
+        <div class="teacher">
+            Profesor: <strong>Suad Destani</strong>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+    </div>
+</header>
+
+<!-- ================= LOGO + NASLOV ================= -->
+<div class="logo-title">
+    <img src="slike/logo.png" alt="Logo škole" class="stilizovana-slika">
+    <h1>Računarstvo i informatika</h1>
+</div>
+
+<!-- ================= GLAVNA NAVIGACIJA ================= -->
+<nav class="glavni-nav">
+    <a href="index.html">Početna</a>
+    <a href="gimnazija.html" >Odeljenja Gimnazije</a>
+    <a href="ekonomija.html" class="active">Odeljenja Ekonomija</a>
+    <a href="pravo.html">Odeljenja Pravo</a>
+    <a href="materijal.html">Materijali za učenje</a>
+    <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<!-- ================= NASLOV + NAV ODELJENJA ================= -->
+<section class="odeljenja-header">
+    <h1>Ekonomski tehničar</h1>
+
+    <nav class="odeljenja-nav">
+        <ul>
+            <li><a href="odeljenjeI-2.html" >Odeljenje I-2<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeII-2.html">Odeljenje II-2<br>Poslovna informatika</a></li>
+            <li><a href="odeljenjeIII-2.html" class="active">Odeljenje III-2<br>Elektronsko poslovanje</a></li>
+            <li><a href="odeljenjeIV-2.html">Odeljenje IV-2<br>Elektronsko poslovanje</a></li>
+        </ul>
+    </nav>
+</section>
+
+<!-- ================= GLAVNI SADRŽAJ ================= -->
+<main>
+
+    <!-- Naslov odeljenja -->
+    <div class="main-header">
+		<h2>Prirodno-matematički smer</h2>
+		<p class="odeljenje">Odeljenje III-2</p>
+		<h3>Nastavne teme</h3>
+	</div>
+
+
+  <!-- ================= IKT ================= -->
+<section id="prva1">
+  <details>
+    <summary>Nastavne teme: 1.Obrada multimedijalnih sadržaja</summary>
+    <ol>
+
+      <li><a href="#" onclick="otvoriPDF('pdf/Upoznavanje_nastavni_plan.pdf'); return false;">Upoznavanje učenika sa nastavnim planom i programom</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Formati_vizuelnih_grafika.pdf'); return false;">Formati vizuelnih grafika</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Formati_vizuelnih_grafika2.pdf'); return false;">Formati vizuelnih grafika</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Web_alat_Canva.pdf'); return false;">Web-alat za izradu i dizajniranje vizuelnih formata Canva</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Web_alat_Canva2.pdf'); return false;">Web-alat za izradu i dizajniranje vizuelnih formata Canva</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Audio_program_Audicity.pdf'); return false;">Program za uređivanje audio datoteka Audicity</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Audio_program_Audicity2.pdf'); return false;">Program za uređivanje audio datoteka Audicity</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Video_program_ActivePresenter.pdf'); return false;">Program za montažu i uređivanje video datoteka Active Presenter</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Video_program_ActivePresenter2.pdf'); return false;">Program za montažu i uređivanje video datoteka Active Presenter</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Internet_katalozi_video.pdf'); return false;">Sajtovi internet katalozi video zapisa (YouTube, Vimeo…)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Internet_katalozi_video2.pdf'); return false;">Sajtovi internet katalozi video zapisa (YouTube, Vimeo…)</a></li>
+
+    </ol>
+  </details>
+</section>
+
+<!-- ================= RAČUNARSTVO ================= -->
+<section id="druga1">
+  <details>
+    <summary>Nastavne teme: 2.Izrada interaktivne prezentacije</summary>
+    <ol>
+
+      <li><a href="#" onclick="otvoriPDF('pdf/Vezba_obrada_multimedija.pdf'); return false;">Vežba obrada multimedijalnih sadržaja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Znacaj_prezentovanja_podataka.pdf'); return false;">Značaj prezentovanja podataka u elektronskom poslovanju</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Nacini_izrade_interaktivnih_prezentacija.pdf'); return false;">Načini izrade interaktivnih prezentacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Nacini_izrade_interaktivnih_prezentacija2.pdf'); return false;">Načini izrade interaktivnih prezentacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Nacini_izrade_interaktivnih_prezentacija3.pdf'); return false;">Načini izrade interaktivnih prezentacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Nacini_izrade_interaktivnih_prezentacija4.pdf'); return false;">Načini izrade interaktivnih prezentacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Online_resenja_interaktivne.pdf'); return false;">Onlajn rešenja za izradu interaktivnih prezentacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Online_resenja_interaktivne2.pdf'); return false;">Onlajn rešenja za izradu interaktivnih prezentacija</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Data_Visualization_Software.pdf'); return false;">Softver za vizuelno predstavljanje podataka (Microsoft Power BI, Tableau i sl.)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Data_Visualization_Software2.pdf'); return false;">Softver za vizuelno predstavljanje podataka (Microsoft Power BI, Tableau i sl.)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/CMS_sistemi.pdf'); return false;">CMS - Sistemi za upravljanje sadržajem na internetu (Wix, Weebly, Wordpress …)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/CMS_sistemi2.pdf'); return false;">CMS - Sistemi za upravljanje sadržajem na internetu (Wix, Weebly, Wordpress …)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/CMS_sistemi3.pdf'); return false;">CMS - Sistemi za upravljanje sadržajem na internetu (Wix, Weebly, Wordpress …)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/CMS_sistemi4.pdf'); return false;">CMS - Sistemi za upravljanje sadržajem na internetu (Wix, Weebly, Wordpress …)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Multimedijalni_sadrzaj.pdf'); return false;">Multimedijalni sadržaj u interaktivnim prezentacijama</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Multimedijalni_sadrzaj2.pdf'); return false;">Multimedijalni sadržaj u interaktivnim prezentacijama</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistematizacija_multimedijalni.pdf'); return false;">Sistematizacija - Multimedijalni sadržaj u interaktivnim prezentacijama</a></li>
+
+    </ol>
+  </details>
+</section>
+<section id="treca1">
+  <details>
+    <summary>Nastavne teme: 3. Osnovni pojmovi elektronskog poslovanja</summary>
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/Osnovi_e-poslovanja.pdf'); return false;">Osnovi elektronskog poslovanja; Forme elektronskog poslovanja (e-trgovina, e-bankarstvo, e-marketing, e-uprava, e-obrazovanje, e-zdravlje)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Osnovi_e-poslovanja2.pdf'); return false;">Osnovi elektronskog poslovanja; Forme elektronskog poslovanja (e-trgovina, e-bankarstvo, e-marketing, e-uprava, e-obrazovanje, e-zdravlje)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Modeli_e-poslovanja.pdf'); return false;">Modeli elektronskog poslovanja (C2C, B2C, C2B, B2B, G2C, B2G)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Modeli_e-poslovanja2.pdf'); return false;">Modeli elektronskog poslovanja (C2C, B2C, C2B, B2B, G2C, B2G)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Prednosti_infrastruktura.pdf'); return false;">Prednosti elektronskog poslovanja, infrastruktura elektronskog poslovanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Prednosti_infrastruktura2.pdf'); return false;">Prednosti elektronskog poslovanja, infrastruktura elektronskog poslovanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Internet_savremeno_poslovanje.pdf'); return false;">Internet i savremeno poslovanje. Digitalni identiteti</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Internet_savremeno_poslovanje2.pdf'); return false;">Internet i savremeno poslovanje. Digitalni identiteti</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Okruzenje_e-poslovanje.pdf'); return false;">Okruženje za uvođenje elektronskog poslovanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Okruzenje_e-poslovanje2.pdf'); return false;">Okruženje za uvođenje elektronskog poslovanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Organizaciona_struktura.pdf'); return false;">Organizacione strukture za elektronsko poslovanje (outsourcing, virtuelni timovi, virtuelne kancelarije)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Organizaciona_struktura2.pdf'); return false;">Organizacione strukture za elektronsko poslovanje (outsourcing, virtuelni timovi, virtuelne kancelarije)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Organizaciona_struktura3.pdf'); return false;">Organizacione strukture za elektronsko poslovanje (outsourcing, virtuelni timovi, virtuelne kancelarije)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Organizaciona_struktura4.pdf'); return false;">Organizacione strukture za elektronsko poslovanje (outsourcing, virtuelni timovi, virtuelne kancelarije)</a></li>
+    </ol>
+  </details>
+</section>
+<section id="cetvrta1">
+  <details>
+    <summary>Nastavne teme: 4. Primena elektronskog poslovanja</summary>
+    <ol>
+      <li><a href="#" onclick="otvoriPDF('pdf/Uvod_u_e-trgovinu.pdf'); return false;">Uvod u elektronsku trgovinu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Komponente_e-trgovine.pdf'); return false;">Komponente elektronske trgovine</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/B2C_model.pdf'); return false;">B2C model elektronske trgovine</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/B2B_model.pdf'); return false;">B2B model elektronske trgovine</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/E-nabavke.pdf'); return false;">E-nabavke</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Trzista.pdf'); return false;">Tržišta</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistemi_placanja.pdf'); return false;">Sistemi plaćanja na Internetu (plaćanje karticama, pouzećem, preko računa…)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Modeli_i_mehanizmi_placanja.pdf'); return false;">Modeli i mehanizmi plaćanja na Internetu (platne kartice, elektronski keš, elektronski novčanici, P2P plaćanja…)</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Mobilna_placanja.pdf'); return false;">Mobilna plaćanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistemi_za_racune.pdf'); return false;">Sistemi za ispostavljanje i plaćanja računa</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Internet_marketing.pdf'); return false;">Internet marketing</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Koriscenje_internet_marketinga.pdf'); return false;">Korišćenje internet marketinga u poslovanju</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Elementi_online_marketinga.pdf'); return false;">Elementi onlajn marketinga: blog članak, imejl pošta (newsletter), društvene mreže</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Online_drustvene_mreze.pdf'); return false;">Onlajn društvene mreže — pojam, karakteristike i vrste</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Primena_drustvenih_mreza.pdf'); return false;">Primena onlajn društvenih mreža u poslovanju</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistematizacija_gradiva_e-poslovanje.pdf'); return false;">Sistematizacija gradiva</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/E-bankarstvo.pdf'); return false;">E-bankarstvo</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Servisi_e-bankarstva.pdf'); return false;">Servisi E-bankarstva</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Instrumenti_placanja_e-bankarstvo.pdf'); return false;">Instrumenti plaćanja u E-bankarstvu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/E-uprava.pdf'); return false;">E-uprava</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Forme_i_servisi_e-uprave.pdf'); return false;">Forme i servisi E-uprave</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Portal_e-uprave.pdf'); return false;">Portal E-uprave, e-katastar, GeoSrbija…</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/E-obrazovanje.pdf'); return false;">E-obrazovanje</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistemi_e-obrazovanja.pdf'); return false;">Sistemi elektronskog obrazovanja</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/E-zdravstvo.pdf'); return false;">E-zdravstvo</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/E-poslovanje_e-zdravstvo.pdf'); return false;">Elektronsko poslovanje u E-zdravstvu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/E-poslovanje_e-zdravstvo2.pdf'); return false;">Elektronsko poslovanje u E-zdravstvu</a></li>
+      <li><a href="#" onclick="otvoriPDF('pdf/Sistematizacija_primena_e-poslovanja.pdf'); return false;">Sistematizacija gradiva — Primena elektronskog poslovanja</a></li>
+    </ol>
+  </details>
+</section>
+
+  </main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  || Predmet : Elektronsko poslovanje
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- HTML stranica: Odeljenja – Ekonomski tehničar -->
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odeljenja Ekonomije</title>
+
+    <!-- Povezivanje CSS fajla -->
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+<!-- ================= TOP HEADER ================= -->
+<header class="top-header">
+    <div class="school">Ekonomsko-turistička škola</div>
+
+    <div class="teacher-social">
+        <div class="teacher">
+            Profesor: <strong>Suad Destani</strong>
+        </div>
+
+        <div class="social">
+            <a href="https://facebook.com" target="_blank" class="social-icon">Fb</a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">In</a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon">LIn</a>
+        </div>
+    </div>
+</header>
+
+<!-- ================= LOGO I NASLOV ================= -->
+<div class="logo-title">
+    <img src="slike/logo.png" class="stilizovana-slika" alt="Logo škole">
+    <h1>Računarstvo i informatika</h1>
+</div>
+
+<!-- ================= GLAVNA NAVIGACIJA ================= -->
+<nav class="glavni-nav">
+    <a href="index.html">Početna</a>
+    <a href="gimnazija.html">Odeljenja Gimnazije</a>
+    <a href="ekonomija.html" class="active">Odeljenja Ekonomija</a>
+    <a href="pravo.html">Odeljenja Pravo</a>
+    <a href="materijal.html">Materijali za učenje</a>
+    <a href="kontakt.html">Kontakt</a>
+</nav>
+<!-- ================= NASLOV STRANICE + ODELJENJA NAV ================= -->
+<section class="odeljenja-header">
+    <h1>Ekonomski tehničar</h1>
+
+    <nav class="odeljenja-nav">
+        <ul>
+            <li><a href="odeljenjeI-2.html" >Odeljenje I-2<br>Računarstvo i informatika</a></li>
+            <li><a href="odeljenjeII-2.html">Odeljenje II-2<br>Poslovna  informatika</a></li>
+            <li><a href="odeljenjeIII-2.html">Odeljenje III-2<br>Elektronsko poslovanje</a></li>
+            <li><a href="odeljenjeIV-2.html">Odeljenje IV-2<br>Elektronsko poslovanje</a></li>
+        </ul>
+    </nav>
+</section>
+<!-- ================= GLAVNI SADRŽAJ ================= -->
+<main>
+	<a href="odeljenjeI-2.html" style="text-decoration:none; color:inherit;">
+    <section id="prvo2">
+        <h2>
+            Računarstvo i informatika<br>
+            Ekonomski tehničar – I-2
+        </h2>
+        <p>
+            Informacije o odeljenju: broj učenika, predmetni nastavnici i raspored časova.
+        </p>
+    </section></a>
+	<a href="odeljenjeII-2.html" style="text-decoration:none; color:inherit;">
+    <section id="drugo2">
+        <h2>
+            Poslovna informatika<br>
+            Ekonomski tehničar – II-2
+        </h2>
+        <p>
+            Informacije o odeljenju: broj učenika, predmetni nastavnici i raspored časova.
+        </p>
+    </section></a>
+	<a href="odeljenjeIII-2.html" style="text-decoration:none; color:inherit;">
+    <section id="trece2">
+        <h2>
+            Elektronsko poslovanje<br>
+            Ekonomski tehničar – III-2
+        </h2>
+        <p>
+            Informacije o odeljenju: broj učenika, predmetni nastavnici i raspored časova.
+        </p>
+    </section></a>
+	<a href="odeljenjeIV-2.html" style="text-decoration:none; color:inherit;">
+    <section id="cetvrto2">
+        <h2>
+            Elektronsko poslovanje<br>
+            Ekonomski tehničar – IV-2
+        </h2>
+        <p>
+            Informacije o odeljenju: broj učenika, predmetni nastavnici i raspored časova.
+        </p>
+    </section>
+	</a>
+</main>
+
+<!-- ================= JS – AKTIVNA STRANICA ================= -->
+<script>
+const links = document.querySelectorAll(".glavni-nav a");
+const currentPage = window.location.pathname.split("/").pop();
+
+links.forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+        link.classList.add("active");
+    }
+});
+</script>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    
+    <div class="left">
+       <strong>Ekonomsko-turistička škola  </strong></br> 
+     Mlike-Dragaš 
+    </div>
+
+    <div class="left">
+        © 2026 <strong>Odsek: Računarstva i informatike  </strong>  
+    </div>
+	<div class="right">
+        <strong>Kontakt:</strong>
+			<strong>Kontakt:</strong>
+				<a href="mailto:suaddestani@hotmail.com" class="adresa">suaddestani@hotmail.com</a></br> 
+			<strong>Telefon:</strong> +3834400000
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,400 @@
+/* =====================================================
+   RESET / OSNOVNA PODEŠAVANJA
+   ===================================================== */
+
+/* Reset svih elemenata: uklanja default margine i padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* širina uključuje padding i border */
+}
+
+/* Telo stranice – globalni stil */
+body {
+    font-family: "Segoe UI", Arial, sans-serif; /* osnovni font */
+    background: linear-gradient(180deg, #f4f7fb 0%, #e9eef5 100%); /* pozadina */
+    color: #333;            /* osnovna boja teksta */
+    line-height: 1.6;       /* razmak između redova */
+    min-height: 100vh;      /* puna visina ekrana */
+    display: flex;          
+    flex-direction: column;/* footer ostaje dole */
+}
+
+/* =====================================================
+   TOP HEADER – ŠKOLA + PROFESOR + DRUŠTVENE MREŽE
+   ===================================================== */
+
+/* Gornje zaglavlje (zeleno) */
+.top-header {
+    background-color: #8BB381; /* svetlo zelena */
+    color: #1f2d1f;            /* tamniji tekst */
+    display: flex;
+    justify-content: space-between; /* levo – desno */
+    align-items: center;
+    padding: 6px 20px;
+    font-size: 14px;
+}
+
+/* Naziv škole – levi deo */
+.top-header .school {
+    font-weight: bold;
+}
+
+/* Desni deo: profesor + mreže */
+.teacher-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Tekst sa imenom profesora */
+.teacher {
+    font-size: 13px;
+    white-space: nowrap; /* ne prelazi u novi red */
+}
+
+/* Kontejner za ikonice društvenih mreža */
+.social {
+    display: flex;
+    gap: 6px;
+}
+
+/* Jedna ikonica društvene mreže */
+.social-icon {
+    width: 24px;
+    height: 24px;
+    background-color: white;
+    color: #2a5ca0;
+    font-weight: bold;
+    border-radius: 50%; /* pravi krug */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Hover efekat ikonice */
+.social-icon:hover {
+    background-color: #2a5ca0;
+    color: white;
+    transform: scale(1.15);
+}
+
+/* =====================================================
+   LOGO + NASLOV SAJTA
+   ===================================================== */
+
+/* Blok sa logom i nazivom sajta */
+.logo-title {
+    background: white;
+    color: #2a5ca0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+}
+
+/* Slika logoa */
+.stilizovana-slika {
+    width: 80px;
+}
+
+/* Glavni naslov sajta */
+.logo-title h1 {
+    font-size: 20px;
+}
+
+/* =====================================================
+   GLAVNA NAVIGACIJA
+   ===================================================== */
+
+/* Navigaciona traka */
+.glavni-nav {
+    background-color: #2a5ca0;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px;
+}
+
+/* Link u navigaciji */
+.glavni-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Hover stanje linka */
+.glavni-nav a:hover {
+    background-color: #1f4477;
+}
+
+/* Aktivna stranica */
+.glavni-nav a.active {
+    background-color: #d4af37;
+    color: black;
+}
+
+/* =====================================================
+   NASLOV STRANICE + NAVIGACIJA ODELJENJA
+   ===================================================== */
+
+/* Zaglavlje sekcije sa odeljenjima */
+.odeljenja-header {
+    background-color: #8BB381;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* prelama na manjim ekranima */
+    gap: 12px;
+}
+
+/* Naslov stranice */
+.odeljenja-header h1 {
+    font-size: 22px;
+    color: black;
+}
+
+/* =====================================================
+   NAVIGACIJA ODELJENJA
+   ===================================================== */
+
+/* Lista odeljenja */
+.odeljenja-nav ul {
+    list-style: none; /* uklanja tačkice */
+    display: flex;
+    gap: 12px;
+}
+
+/* Dugme odeljenja */
+.odeljenja-nav a {
+    display: block;
+    padding: 8px 12px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #2a5ca0;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 8px;
+    background: #eef4ff;
+    transition: 0.3s;
+}
+
+/* Hover i aktivno odeljenje */
+.odeljenja-nav a:hover,
+.odeljenja-nav a.active {
+    background-color: #d4af37;
+    color: black;
+}
+
+/* =====================================================
+   MAIN HEADER – ZAGLAVLJE UNUTAR MAIN-A
+   ===================================================== */
+
+/* Zaglavlje u main gridu */
+.main-header {
+    grid-column: 1 / -1; /* zauzima celu širinu */
+    background: #d4af37;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Smer */
+.main-header h2 {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+/* Odeljenje */
+.main-header .odeljenje {
+    font-size: 14px;
+    margin-bottom: 4px;
+    opacity: 0.9;
+}
+
+/* Podnaslov */
+.main-header h3 {
+    font-size: 16px;
+    color: black;
+}
+
+/* =====================================================
+   MAIN – GRID SA SEKCIJAMA
+   ===================================================== */
+
+/* Glavni sadržaj */
+main {
+    flex: 1; /* gura footer na dno */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* tri kolone */
+    gap: 20px;
+    padding: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Jedna kartica u main-u */
+main section {
+    background-color: #ffffff;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+/* Hover kartice */
+main section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+}
+
+/* Naslov u kartici */
+main h2 {
+    color: #2a5ca0;
+    margin-bottom: 10px;
+}
+
+/* Tekst u kartici */
+main p {
+    color: #444;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+/* Donji deo sajta */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* =====================================================
+   RESPONSIVE – TABLET
+   ===================================================== */
+
+/* Tablet prilagođavanje */
+@media (max-width: 1024px) {
+    main {
+        grid-template-columns: repeat(2, 1fr); /* dve kolone */
+    }
+}
+
+/* =====================================================
+   RESPONSIVE – TELEFON
+   ===================================================== */
+
+/* Telefon prilagođavanje */
+@media (max-width: 768px) {
+
+    /* Top header ide u kolonu */
+    .top-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 6px;
+    }
+
+    /* Profesor i mreže ispod */
+    .teacher-social {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    /* Logo i naslov u koloni */
+    .logo-title {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Navigacija u koloni */
+    .glavni-nav {
+        flex-direction: column;
+    }
+
+    /* Header odeljenja centriran */
+    .odeljenja-header {
+        text-align: center;
+        padding: 10px 20px;
+    }
+
+    /* Odeljenja jedno ispod drugog */
+    .odeljenja-nav ul {
+        flex-direction: column;
+    }
+
+    /* Main jedna kolona */
+    main {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    /* Footer u koloni */
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+    }
+}
+summary {
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: center;
+    margin: 0 auto;
+
+}
+li a {
+    text-decoration: none;
+    color: #1a5cff;
+}
+
+li a:hover {
+    text-decoration: underline;
+    color: #0b2e99;
+}
+ul {
+    list-style-type: none; /* uklanja tačkice sa liste, opcionalno */
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 8px; /* razmak između stavki */
+}
+
+li a {
+    text-decoration: none; /* uklanja podvlačenje po defaultu */
+    color: #1a5cff;       /* osnovna boja linka */
+    transition: all 0.3s ease; /* glatka promena boje i podvlačenja */
+}
+
+li a:hover {
+    color: #ff6600;       /* boja kada se pređe mišem */
+    text-decoration: underline; /* dodaje podvlačenje */
+}
+ol{
+    padding-left: 30px;
+    list-style-position: outside;/*Da budu u okviru liste*/
+}
+.adresa {
+    color: white;
+}
+
+.adresa:visited,
+.adresa:hover,
+.adresa:active {
+    color: white;
+}

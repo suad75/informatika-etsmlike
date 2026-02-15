@@ -1,0 +1,194 @@
+/* ===== OSNOVNO ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f7f7f7;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background-color: #8BB381;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px;
+    font-size: 14px;
+}
+
+header .school {
+    font-weight: bold;
+}
+
+.teacher-social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== SOCIAL IKONE ===== */
+
+.social {
+    display: flex;
+    gap: 5px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background-color: white;
+    color: #2a5ca0;
+    font-weight: bold;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social-icon:hover {
+    background-color: #2a5ca0;
+    color: white;
+}
+
+/* ===== LOGO ===== */
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    background: white;
+    color: #2a5ca0;
+    padding: 10px 20px;
+}
+
+.stilizovana-slika {
+    width: 80px;
+    margin-right: 15px;
+}
+
+/* ===== NAVIGACIJA ===== */
+
+.glavni-nav {
+    background-color: #2a5ca0;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.glavni-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+.glavni-nav a:hover {
+    background-color: #1f4477;
+}
+
+.glavni-nav a.active {
+    background-color: #d4af37;
+    color: black;
+    font-weight: bold;
+}
+
+/* ===== MAIN — CELOM ŠIRINOM ===== */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* ===== VESTI — JEDNA ISPOD DRUGE ===== */
+
+.vest {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-left: 6px solid #2a5ca0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Naslov vesti */
+.vest h3 {
+    margin-top: 0;
+    color: #2a5ca0;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    font-size: 14px;
+}
+
+.right {
+    text-align: right;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    .logo-title {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .stilizovana-slika {
+        margin-bottom: 10px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+}
+/* Dugme */
+.pdf-dugme summary {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #4caf50; /* ista boja kao dugmad */
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    list-style: none;
+}
+
+/* Uklanja trougao */
+.pdf-dugme summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Lista izgleda kao nastavak dugmeta */
+.pdf-lista {
+    background: white;
+    border-radius: 0 0 6px 6px;
+    overflow: hidden;
+}
+
+.pdf-lista a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+}
+
+.pdf-lista a:hover {
+    background: #f2f2f2;
+}
